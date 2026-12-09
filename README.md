@@ -21,6 +21,8 @@ This repository contains my practical exercises for **CSF3133 Web Programming**.
 - Semantic HTML elements
 - HTML entities and validation work
 - CSS selectors, page styling, and multimedia
+- JavaScript interactions, validation, and dynamic components
+- Responsive UI components such as overlays, navigation, cards, progress bars, slideshows, and collapsible sections
 
 > **Lecturer:** Dr. Ily Amalina
 
@@ -122,6 +124,23 @@ Practises JavaScript events, form validation, DOM updates, timers, and interacti
 | Problem A - Rock, Paper, Scissors | [Open `lab6_ExerA.html`](Lab6_CSF3133/ProblemA/lab6_ExerA.html) |
 | Problem B - Grade calculator | [Open `grade.html`](Lab6_CSF3133/ProblemB/grade.html) |
 
+### [Lab 7 - Interactive CSS and JavaScript](Lab7_CSF3133/)
+
+Practises transparent image text, profile cards, progress bars, side navigation, collapsible sections, automatic slideshows, and forms placed over images.
+
+| Exercise | Open |
+| --- | --- |
+| Transparent image text | [Open `transparent-image-text.html`](Lab7_CSF3133/transparent-image-text.html) |
+| Profile card | [Open `profile-card.html`](Lab7_CSF3133/profile-card.html) |
+| Side navigation | [Open `side-navigation.html`](Lab7_CSF3133/side-navigation.html) |
+| Progress bar | [Open `progress-bar.html`](Lab7_CSF3133/progress-bar.html) |
+| Collapsible section | [Open `collapsible.html`](Lab7_CSF3133/collapsible.html) |
+| Automatic slideshow | [Open `slideshow.html`](Lab7_CSF3133/slideshow.html) |
+| Form on image | [Open `form-on-image.html`](Lab7_CSF3133/form-on-image.html) |
+| Problem A - EcoKampus Volunteer Day | [Open `ecokampus_volunteer_day.html`](Lab7_CSF3133/ProblemA_Lab7/ecokampus_volunteer_day.html) |
+| Problem B - KampusFit Club Membership | [Open `Lab7_ExerB.html`](Lab7_CSF3133/ProblemB_Lab7/Lab7_ExerB.html) |
+| Validation screenshots | [View folder](https://github.com/Am1rulAdli/S79559_CSF3133_K3/tree/main/Lab7_CSF3133/Validation_Lab7) |
+
 ## Project structure
 
 ```text
@@ -132,7 +151,8 @@ Practises JavaScript events, form validation, DOM updates, timers, and interacti
 ├── Lab3_CSF3133/           # Lab 3 exercises and validation screenshots
 ├── Lab4_CSF3133/           # Lab 4 CSS, multimedia, and validation work
 ├── Lab5_CSF3133/           # Lab 5 CSS, webpages, and validation screenshots
-└── Lab6_CSF3133/           # Lab 6 JavaScript exercises and applications
+├── Lab6_CSF3133/           # Lab 6 JavaScript exercises and applications
+└── Lab7_CSF3133/           # Lab 7 interactive CSS and JavaScript components
 ```
 
 ## How to view the exercises
