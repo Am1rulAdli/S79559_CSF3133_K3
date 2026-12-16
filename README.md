@@ -23,6 +23,7 @@ This repository contains my practical exercises for **CSF3133 Web Programming**.
 - CSS selectors, page styling, and multimedia
 - JavaScript interactions, validation, and dynamic components
 - Responsive UI components such as overlays, navigation, cards, progress bars, slideshows, and collapsible sections
+- Bootstrap 5 layouts, components, forms, responsive images, and custom themes
 
 > **Lecturer:** Dr. Ily Amalina
 
@@ -141,6 +142,20 @@ Practises transparent image text, profile cards, progress bars, side navigation,
 | Problem B - KampusFit Club Membership | [Open `Lab7_ExerB.html`](Lab7_CSF3133/ProblemB_Lab7/Lab7_ExerB.html) |
 | Validation screenshots | [View folder](https://github.com/Am1rulAdli/S79559_CSF3133_K3/tree/main/Lab7_CSF3133/Validation_Lab7) |
 
+### [Lab 8 - Bootstrap 5](Lab8_CSF3133/)
+
+Practises Bootstrap 5 layouts and components, responsive images and typography, forms, navigation, grids, cards, carousels, modals, and custom theme styling.
+
+| Exercise | Open |
+| --- | --- |
+| Guided 8.3 - Basic Bootstrap page | [Open `8.3_first_bootstrap_page.html`](Lab8_CSF3133/guided_exercises/8.3_first_bootstrap_page.html) |
+| Guided 8.4/8.5 - Images and typography | [Open `8.4_8.5_image_typography.html`](Lab8_CSF3133/guided_exercises/8.4_8.5_image_typography.html) |
+| Guided 8.6 - Bootstrap forms | [Open `8.6_bootstrap_forms.html`](Lab8_CSF3133/guided_exercises/8.6_bootstrap_forms.html) |
+| Exercise A - Pantai Permai Resort | [Open `index.html`](Lab8_CSF3133/lab8_ExerA/index.html) |
+| Exercise B - TechZone Gadget Store | [Open `store.html`](Lab8_CSF3133/lab8_ExerB/store.html) |
+| FutureTech Solutions project | [Open `index.html`](Lab8_CSF3133/FutureTech_Solutions/index.html) |
+| Validation screenshots | [View folder](https://github.com/Am1rulAdli/S79559_CSF3133_K3/tree/main/Lab8_CSF3133/Validation) |
+
 ## Project structure
 
 ```text
@@ -152,7 +167,8 @@ Practises transparent image text, profile cards, progress bars, side navigation,
 ├── Lab4_CSF3133/           # Lab 4 CSS, multimedia, and validation work
 ├── Lab5_CSF3133/           # Lab 5 CSS, webpages, and validation screenshots
 ├── Lab6_CSF3133/           # Lab 6 JavaScript exercises and applications
-└── Lab7_CSF3133/           # Lab 7 interactive CSS and JavaScript components
+├── Lab7_CSF3133/           # Lab 7 interactive CSS and JavaScript components
+└── Lab8_CSF3133/           # Lab 8 Bootstrap 5 layouts, themes, and projects
 ```
 
 ## How to view the exercises
