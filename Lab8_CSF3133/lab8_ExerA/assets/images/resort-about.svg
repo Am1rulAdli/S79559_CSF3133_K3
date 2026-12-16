@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="600" height="380" role="img" aria-label="Sunrise over Pantai Batu Buruk">
+  <defs>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#CBEFF7"/>
+      <stop offset="100%" stop-color="#E6F8FC"/>
+    </linearGradient>
+    <linearGradient id="seaGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0E7490"/>
+      <stop offset="100%" stop-color="#0B3C49"/>
+    </linearGradient>
+  </defs>
+  <!-- Sky -->
+  <rect width="600" height="380" rx="16" fill="url(#skyGrad)"/>
+  <!-- Sun -->
+  <circle cx="465" cy="145" r="46" fill="#F2B544"/>
+  <!-- Distant headland / hills -->
+  <polygon points="80,260 220,165 345,260" fill="#0B3C49"/>
+  <polygon points="240,260 355,195 450,260" fill="#155E75"/>
+  <!-- Sea -->
+  <rect x="0" y="260" width="600" height="65" fill="url(#seaGrad)"/>
+  <!-- Sun reflection -->
+  <rect x="430" y="276" width="70" height="6" rx="3" fill="#F2B544" opacity="0.85"/>
+  <rect x="442" y="292" width="46" height="5" rx="2.5" fill="#F2B544" opacity="0.65"/>
+  <!-- Beach sand -->
+  <rect x="0" y="325" width="600" height="55" fill="#FDF6E7"/>
+</svg>
