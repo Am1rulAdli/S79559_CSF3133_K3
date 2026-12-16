@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" width="640" height="460" role="img" aria-label="FutureTech Cloud and IT Consulting Illustration">
+  <defs>
+    <linearGradient id="bgCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer Dashboard Frame -->
+  <rect x="20" y="20" width="600" height="420" rx="20" fill="url(#bgCard)" stroke="#334155" stroke-width="2"/>
+  <!-- Top Window Bar -->
+  <circle cx="52" cy="48" r="6" fill="#ef4444"/>
+  <circle cx="72" cy="48" r="6" fill="#f59e0b"/>
+  <circle cx="92" cy="48" r="6" fill="#22c55e"/>
+  <rect x="125" y="41" width="180" height="14" rx="7" fill="#334155"/>
+  <!-- Metric Cards -->
+  <rect x="46" y="82" width="170" height="92" rx="12" fill="#1e293b" stroke="#334155"/>
+  <text x="64" y="112" font-family="Inter, Arial, sans-serif" font-size="12" fill="#94a3b8">Cloud Uptime</text>
+  <text x="64" y="148" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="700" fill="#38bdf8">99.98%</text>
+
+  <rect x="235" y="82" width="170" height="92" rx="12" fill="#1e293b" stroke="#334155"/>
+  <text x="253" y="112" font-family="Inter, Arial, sans-serif" font-size="12" fill="#94a3b8">Threats Blocked</text>
+  <text x="253" y="148" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="700" fill="#a78bfa">14.2K</text>
+
+  <rect x="424" y="82" width="170" height="92" rx="12" fill="#1e293b" stroke="#334155"/>
+  <text x="442" y="112" font-family="Inter, Arial, sans-serif" font-size="12" fill="#94a3b8">Active Clients</text>
+  <text x="442" y="148" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="700" fill="#34d399">120+</text>
+
+  <!-- Performance Chart Area -->
+  <rect x="46" y="196" width="358" height="214" rx="12" fill="#1e293b" stroke="#334155"/>
+  <text x="66" y="226" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">Infrastructure Efficiency Index</text>
+  <!-- Grid Lines -->
+  <line x1="66" y1="260" x2="384" y2="260" stroke="#334155" stroke-dasharray="4"/>
+  <line x1="66" y1="305" x2="384" y2="305" stroke="#334155" stroke-dasharray="4"/>
+  <line x1="66" y1="350" x2="384" y2="350" stroke="#334155" stroke-dasharray="4"/>
+  <!-- Bar Chart -->
+  <rect x="82" y="320" width="28" height="60" rx="6" fill="#334155"/>
+  <rect x="130" y="298" width="28" height="82" rx="6" fill="#0284c7"/>
+  <rect x="178" y="280" width="28" height="100" rx="6" fill="#0ea5e9"/>
+  <rect x="226" y="262" width="28" height="118" rx="6" fill="#38bdf8"/>
+  <rect x="274" y="246" width="28" height="134" rx="6" fill="#6366f1"/>
+  <rect x="322" y="232" width="28" height="148" rx="6" fill="url(#accentBar)"/>
+
+  <!-- Right Side Status Panel -->
+  <rect x="424" y="196" width="170" height="214" rx="12" fill="#1e293b" stroke="#334155"/>
+  <text x="442" y="226" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">System Health</text>
+  <rect x="442" y="248" width="134" height="10" rx="5" fill="#334155"/>
+  <rect x="442" y="248" width="122" height="10" rx="5" fill="#0ea5e9"/>
+  <text x="442" y="278" font-family="Inter, Arial, sans-serif" font-size="11" fill="#94a3b8">Cloud Migration: 92%</text>
+
+  <rect x="442" y="298" width="134" height="10" rx="5" fill="#334155"/>
+  <rect x="442" y="298" width="128" height="10" rx="5" fill="#22c55e"/>
+  <text x="442" y="328" font-family="Inter, Arial, sans-serif" font-size="11" fill="#94a3b8">Security Audit: 96%</text>
+
+  <rect x="442" y="348" width="134" height="10" rx="5" fill="#334155"/>
+  <rect x="442" y="348" width="110" height="10" rx="5" fill="#818cf8"/>
+  <text x="442" y="378" font-family="Inter, Arial, sans-serif" font-size="11" fill="#94a3b8">DevOps CI/CD: 84%</text>
+</svg>

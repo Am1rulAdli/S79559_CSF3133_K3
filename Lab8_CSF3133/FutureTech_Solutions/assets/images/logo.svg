@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 48" width="220" height="48" role="img" aria-label="FutureTech Solutions Logo">
+  <defs>
+    <linearGradient id="ftGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+  </defs>
+  <!-- Emblem -->
+  <rect x="2" y="4" width="40" height="40" rx="10" fill="url(#ftGrad)"/>
+  <path d="M13 15h18v4H18v5h10v4H18v7h-5V15z" fill="#ffffff"/>
+  <circle cx="31" cy="31" r="3.5" fill="#38bdf8"/>
+  <!-- Brand Wordmark -->
+  <text x="52" y="25" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff" letter-spacing="0.2">FutureTech</text>
+  <text x="52" y="40" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#94a3b8" letter-spacing="2.2">SOLUTIONS</text>
+</svg>
